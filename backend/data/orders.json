@@ -1,0 +1,14 @@
+[
+  {
+    "id": 10001,
+    "userId": 1,
+    "status": "Pending",
+    "totalAmount": 3.99,
+    "shippingName": "narayan",
+    "shippingAddress": "123 Fresh Lane, Green Valley, CA 94016",
+    "shippingEmail": "narayan312@example.com",
+    "shippingPhone": "+1 (555) 123-4567",
+    "paymentMethod": "Cash on Delivery",
+    "createdAt": "2026-05-29T11:17:22.596Z"
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1,
+    "name": "Fruits & Vegetables",
+    "slug": "fruits-vegetables",
+    "icon": "Apple"
+  },
+  {
+    "id": 2,
+    "name": "Bakery & Bread",
+    "slug": "bakery-bread",
+    "icon": "Croissant"
+  },
+  {
+    "id": 3,
+    "name": "Dairy & Eggs",
+    "slug": "dairy-eggs",
+    "icon": "Egg"
+  },
+  {
+    "id": 4,
+    "name": "Meat & Seafood",
+    "slug": "meat-seafood",
+    "icon": "Fish"
+  },
+  {
+    "id": 5,
+    "name": "Pantry & Snacks",
+    "slug": "pantry-snacks",
+    "icon": "Cookie"
+  },
+  {
+    "id": 6,
+    "name": "Dairy & Eggs",
+    "slug": "dairy-eggs",
+    "icon": "Egg"
+  }
+]

@@ -1,0 +1,9 @@
+[
+  {
+    "id": 1,
+    "name": "John Doe",
+    "email": "johndoe@example.com",
+    "address": "123 Fresh Lane, Green Valley, CA 94016",
+    "phone": "+1 (555) 123-4567"
+  }
+]

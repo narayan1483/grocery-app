@@ -1,0 +1,9 @@
+[
+  {
+    "id": 1,
+    "orderId": 10001,
+    "productId": 1,
+    "quantity": 1,
+    "price": 3.99
+  }
+]
